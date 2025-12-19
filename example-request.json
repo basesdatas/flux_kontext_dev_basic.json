@@ -1,0 +1,54 @@
+{
+  "input": {
+    "workflow": {
+      "136": {
+        "inputs": {
+          "filename_prefix": "ComfyUI",
+          "images": [
+            "192",
+            0
+          ]
+        },
+        "class_type": "SaveImage",
+        "_meta": {
+          "title": "SaveImage"
+        }
+      },
+      "190": {
+        "inputs": {
+          "image": "flux_kontext_dev_basic_input_image.jpg"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "LoadImage"
+        }
+      },
+      "191": {
+        "inputs": {
+          "image": "flux_kontext_dev_basic_input_image.jpg"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "LoadImage"
+        }
+      },
+      "192": {
+        "inputs": {
+          "filename": "Using this elegant style, create a portrait of a swan wearing a pearl tiara and lace collar, maintaining the same refined quality and soft color tones.",
+          "image1": [
+            "190",
+            0
+          ],
+          "image2": [
+            "191",
+            0
+          ]
+        },
+        "class_type": "654c828f-2572-47e8-ba85-8a832c89b30c",
+        "_meta": {
+          "title": "654c828f-2572-47e8-ba85-8a832c89b30c"
+        }
+      }
+    }
+  }
+}
